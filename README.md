@@ -31,6 +31,7 @@ Here are some ideas to get you started:
 분야: Synthetic Episode Distillation, Tool-Use Behavioral Transfer, Industrial Reasoning, Physics-Based Simulation, LoRA
 
 발표 연도: 2026
+<img width="4000" height="3000" alt="ICONI2026" src="https://github.com/user-attachments/assets/ec5c1a7f-889d-4d1d-9c69-5f8f0f4ccfe7" />
 
 
 ## 🪅 2026 열처리학회 발표 자료  [[Foundation Model]](https://drive.google.com/file/d/1hfHewWFkFZ7LlTHnuRfarlO4UZyseFFY/view?usp=sharing) [[Sythetic Episode Distillation]](https://drive.google.com/file/d/1dokeLcP7F5lOMSXkQybmiXuwS3tAk6RF/view?usp=sharing)
